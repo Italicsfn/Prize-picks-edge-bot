@@ -43,7 +43,14 @@ export const otherWorks = {
         '1WiyJToRV6IKN_gwT6jlKwhI2OsH_szzh',
       ],
     },
-    { id: '1rZ5HaTzMbzm4LBjyYpiMyezS_km7MguA' }, // Soccer
+    {
+      // Two "Soccer" folders combined into one tab.
+      name: 'Soccer',
+      ids: [
+        '1rZ5HaTzMbzm4LBjyYpiMyezS_km7MguA',
+        '1evFrD_TzzHcia-RZ2NGBykJ33q8veca1',
+      ],
+    },
     { id: '1No_H_5c8mqOMg_6yALKlziSSCZr4J0EN' }, // Car
   ],
 }
